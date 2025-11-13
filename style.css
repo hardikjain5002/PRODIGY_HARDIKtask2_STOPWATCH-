@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  background: rgb(9, 47, 170);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+.header {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #fff;
+  text-align: center;
+  margin: 60px 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #358ad4, #3e50a8);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  flex-direction: column;
+  width: 90%;
+  max-width: 600px;
+}
+
+.stopwatch {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #4facfe, #6a82fb);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+}
+
+.time-display {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.time {
+  text-align: center;
+  flex: 1;
+  min-width: 70px;
+}
+
+.time h2 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 4.5rem);
+  font-weight: bold;
+}
+
+.time small {
+  display: block;
+  margin-top: 5px;
+  font-size: clamp(0.7rem, 2vw, 1rem);
+  opacity: 0.8;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 768px) {
+  .container,
+  .stopwatch {
+    width: 100%;
+    padding: 15px 20px;
+  }
+
+  .header {
+    margin: 40px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    font-size: 2rem;
+  }
+
+  .time-display {
+    gap: 8px;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+.laps-container {
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.laps-container h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+#laps-list {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#laps-list li {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
